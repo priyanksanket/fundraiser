@@ -13,7 +13,7 @@ A modern, full-stack crowdfunding platform built with **Next.js**, **Tailwind CS
   - Track your started campaigns.
   - View high-level stats (Total Raised, Total Donors).
   - **Soft Termination**: Gracefully end campaigns with a two-step confirmation flow.
-- **Secure Donations**:
+- **Secure Donations**: 
   - Integrated with **Stripe** for seamless payment processing.
   - Server-side guards prevent donations to fully funded or terminated campaigns.
 - **User Authentication**: Secure Google Sign-In powered by **NextAuth.js**.
